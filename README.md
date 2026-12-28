@@ -4,13 +4,14 @@
 
 **PERDRIX** says *how to fill in* the dental part of the disaster victim identification (DVI) forms of INTERPOL, ante mortem (AM) and post mortem (PM), so that records entered by different experts, in different countries, stay comparable. It does not replace the INTERPOL forms: it is compatible with them.
 
-> **Status: working draft** (version `0.32.7-draft`). The norm changes from one version to the next and has not yet been reviewed by peers: **use fictitious data only.**
+> **Status: working draft** (version `0.33.0-draft`). The norm changes from one version to the next and is under review by forensic odontology experts: **use fictitious data only.**
 
 ## What is here
 
 | Path | Content |
 |---|---|
-| `norm/perdrix_norm_0.32.7-draft.json` | **The norm** (the version is in the name of the file): a single JSON file (vocabularies, rules, parameters of the AM/PM comparison, labels in English, French and Spanish, correspondences with the fields of the INTERPOL forms and the PlassData codes). |
+| `norm/perdrix_norm_0.33.0-draft.json` | **The norm** (the version is in the name of the file): a single JSON file (vocabularies, rules, parameters of the AM/PM comparison, labels in English, French and Spanish, correspondences with the fields of the INTERPOL forms and the PlassData codes). |
+| `norm/` (other files) | The earlier versions, kept for reference: the latest one prevails. |
 
 This repository holds the norm only. Its structure and the reasons for choosing JSON are presented on the site: <https://perdrix-dvi.org/en/standard.html>. The application that applies it, **PERDRIX-DVI** (a prototype that keeps its data in the user's browser), is at <https://perdrix-dvi.org/app/>.
 
@@ -24,11 +25,11 @@ The norm and the texts of this repository are published under [CC BY 4.0](LICENS
 
 ## Citing
 
-See `CITATION.cff` (GitHub's "Cite this repository" reads it). In short: Diakonoff H. *PERDRIX, an open norm for filling in DVI records*, version 0.32.7-draft, 2026. <https://perdrix-dvi.org/>
+See `CITATION.cff` (GitHub's "Cite this repository" reads it). In short: Diakonoff H. *PERDRIX, an open norm for filling in DVI records*, version 0.33.0-draft, 2026. <https://perdrix-dvi.org/>
 
 ## Contributing
 
-Remarks, errors and proposals are welcome as [issues](https://github.com/Forensic-Odontologist/perdrix/issues). Until peer review and a first stable version, the author decides what enters the norm.
+Remarks, errors and proposals are welcome as [issues](https://github.com/Forensic-Odontologist/perdrix/issues). Until this review is complete and a first stable version is out, the author decides what enters the norm.
 
 ## Disclaimers
 
