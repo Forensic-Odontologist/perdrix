@@ -2,17 +2,20 @@
 
 *[English version](README.md)*
 
-**PERDRIX** dit *comment remplir* la partie dentaire des formulaires d'identification des victimes de catastrophes (DVI) d'INTERPOL, ante mortem (AM) et post mortem (PM), pour que des fiches saisies par des experts différents, dans des pays différents, restent comparables. Elle ne remplace pas les formulaires d'INTERPOL : elle est compatible avec eux.
+**PERDRIX** est une norme qui indique *comment remplir* la partie dentaire des formulaires d'identification des victimes de catastrophes (DVI) d'INTERPOL, ante mortem (AM) et post mortem (PM), pour que des fiches saisies par des experts différents, dans des pays différents et/ou avec des outils différents, restent comparables. Elle ne remplace pas les formulaires DVI d'INTERPOL : elle est compatible avec eux.
 
-> **Statut : version de travail** (version `0.32.7-draft`). La norme change d'une version à l'autre et n'a pas encore été relue par des pairs : **n'utiliser que des données fictives.**
+> **Statut : version de travail** (version `0.33.0-draft`). La norme change d'une version à l'autre et est en cours de relecture par des experts odontologistes : **n'utiliser que des données fictives.**
 
 ## Contenu
 
 | Chemin | Contenu |
 |---|---|
-| `norm/perdrix_norm_0.32.7-draft.json` | **La norme** (la version est dans le nom du fichier) : un seul fichier JSON (vocabulaires, règles, paramètres de la comparaison AM/PM, libellés en anglais, français et espagnol, correspondances avec les champs des formulaires d'INTERPOL et les codes PlassData). |
+| `norm/perdrix_norm_0.33.0-draft.json` | **La norme** (la version est dans le nom du fichier) : un seul fichier JSON (vocabulaires, règles, paramètres de la comparaison AM/PM, libellés en anglais, français et espagnol, correspondances avec les champs des formulaires d'INTERPOL et les codes PlassData). |
+| `norm/` (autres fichiers) | Les versions précédentes, gardées pour référence : la plus récente fait foi. |
 
-Ce dépôt ne contient que la norme. Sa structure et les raisons du choix de JSON sont présentées sur le site : <https://perdrix-dvi.org/fr/norme.html>. L'application qui l'applique, **PERDRIX-DVI** (un prototype qui garde ses données dans le navigateur de l'utilisateur), est à l'adresse <https://perdrix-dvi.org/app/>.
+Ce dépôt Github ne contient que la norme. Vous pouvez trouver une présentation de sa structure et les raisons du choix de JSON sont présentées sur le site : <https://perdrix-dvi.org/fr/norme.html>. 
+
+L'application qui l'applique, **PERDRIX-DVI**, se trouve quant à lui à l'adresse <https://perdrix-dvi.org/app/>.
 
 ## Licence
 
@@ -24,11 +27,11 @@ La norme et les textes de ce dépôt sont publiés sous licence [CC BY 4.0](LICE
 
 ## Citer
 
-Voir `CITATION.cff` (la fonction « Cite this repository » de GitHub le lit). En bref : Diakonoff H. *PERDRIX, an open norm for filling in DVI records*, version 0.32.7-draft, 2026. <https://perdrix-dvi.org/>
+Voir `CITATION.cff` (la fonction « Cite this repository » de GitHub le lit). En bref : Diakonoff H. *PERDRIX, an open norm for filling in DVI records*, version 0.33.0-draft, 2026. <https://perdrix-dvi.org/>
 
 ## Contribuer
 
-Remarques, erreurs et propositions sont les bienvenues sous forme d'[issues](https://github.com/Forensic-Odontologist/perdrix/issues). Jusqu'à la relecture par des pairs et à une première version stable, l'auteur décide de ce qui entre dans la norme.
+Remarques, erreurs et propositions sont les bienvenues sous forme d'[issues](https://github.com/Forensic-Odontologist/perdrix/issues). Jusqu'à la fin de cette relecture et à une première version stable, l'auteur décide de ce qui entre dans la norme.
 
 ## Avertissements
 
