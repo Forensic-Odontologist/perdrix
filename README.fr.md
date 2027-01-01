@@ -27,7 +27,7 @@ La norme et les textes de ce dépôt sont publiés sous licence [CC BY 4.0](LICE
 
 ## Citer
 
-Voir `CITATION.cff` (la fonction « Cite this repository » de GitHub le lit). En bref : Diakonoff H. *PERDRIX, an open norm for filling in DVI records*, version {{version}}, {{year}}. <https://perdrix-dvi.org/>
+Voir `CITATION.cff` (la fonction « Cite this repository » de GitHub le lit). En bref : Diakonoff H. *PERDRIX, an open norm for filling in DVI records*, 2027. <https://perdrix-dvi.org/>
 
 ## Contribuer
 
