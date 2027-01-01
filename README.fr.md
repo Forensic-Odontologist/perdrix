@@ -4,13 +4,13 @@
 
 **PERDRIX** est une norme qui indique *comment remplir* la partie dentaire des formulaires d'identification des victimes de catastrophes (DVI) d'INTERPOL, ante mortem (AM) et post mortem (PM), pour que des fiches saisies par des experts différents, dans des pays différents et/ou avec des outils différents, restent comparables. Elle ne remplace pas les formulaires DVI d'INTERPOL : elle est compatible avec eux.
 
-> **Statut : version de travail** (version `{{version}}`). La norme change d'une version à l'autre et est en cours de relecture par des experts odontologistes : **n'utiliser que des données fictives.**
+> **Statut : version de travail** (version `0.33.1-draft`). La norme change d'une version à l'autre et est en cours de relecture par des experts odontologistes : **n'utiliser que des données fictives.**
 
 ## Contenu
 
 | Chemin | Contenu |
 |---|---|
-| `norm/perdrix_norm_{{version}}.json` | **La norme** (la version est dans le nom du fichier) : un seul fichier JSON (vocabulaires, règles, paramètres de la comparaison AM/PM, libellés en anglais, français et espagnol, correspondances avec les champs des formulaires d'INTERPOL et les codes PlassData). |
+| `norm/perdrix_norm_0.33.1-draft.json` | **La norme** (la version est dans le nom du fichier) : un seul fichier JSON (vocabulaires, règles, paramètres de la comparaison AM/PM, libellés en anglais, français et espagnol, correspondances avec les champs des formulaires d'INTERPOL et les codes PlassData). |
 | `norm/` (autres fichiers) | Les versions précédentes, gardées pour référence : la plus récente fait foi. |
 
 Ce dépôt GitHub ne contient que la norme. Une présentation de sa structure et des raisons du choix de JSON se trouve sur le site : <https://perdrix-dvi.org/fr/norme.html>.
@@ -27,7 +27,7 @@ La norme et les textes de ce dépôt sont publiés sous licence [CC BY 4.0](LICE
 
 ## Citer
 
-Voir `CITATION.cff` (la fonction « Cite this repository » de GitHub le lit). En bref : Diakonoff H. *PERDRIX, an open norm for filling in DVI records*, 2027. <https://perdrix-dvi.org/>
+Voir `CITATION.cff` (la fonction « Cite this repository » de GitHub le lit). En bref : Diakonoff H. *PERDRIX, an open norm for filling in DVI records*, version 0.33.1-draft, 2027. <https://perdrix-dvi.org/>
 
 ## Contribuer
 
